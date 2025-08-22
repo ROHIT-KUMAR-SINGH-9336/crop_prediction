@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ML API</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+<!-- codes missing -->
+</head>
+
+<body>
+    <div class="login">
+        <h1>Crop prediction Model</h1>
+        <!-- form 1 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="Nitrogen" placeholder="Nitrogen" required="required" /> 
+
+        <!-- form 2 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="phosphrous" placeholder="phosphrous" required="required" />        
+
+        <!-- form 3 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="potassium" placeholder="potassium" required="required" />
+        
+        <!-- form 4 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="temperature" placeholder="temperature" required="required" />
+        
+        <!-- form 5 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="humidity" placeholder="humidity" required="required" />
+            
+        <!-- form 6 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="PH" placeholder="PH" required="required" />
+            
+        <!-- form 7 -->
+        <form action="{{url_for('predict')}}" method="post">
+            <input type="text" name="rainfall" placeholder="rainfall" required="required" />
+
+            <button type="submit" class="btn btn_primary btn-block btn-large"> predict </button>
+        </form>
+        <h1 id="predi">{{ prediction_text }}</h1>
+    </div>
+</body>
+
+</html>
